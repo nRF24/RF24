@@ -108,10 +108,10 @@ void setup(void) {
     // wait for user input
   }
   uint8_t dataRate = Serial.parseInt();
-  if (dataRate == 50) {
+  if (dataRate == 2) {
     Serial.println(F("Using 2 Mbps."));
     radio.setDataRate(RF24_2MBPS);
-  } else if (dataRate == 51) {
+  } else if (dataRate == 3) {
     Serial.println(F("Using 250 kbps."));
     radio.setDataRate(RF24_250KBPS);
   } else {
