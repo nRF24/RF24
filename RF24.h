@@ -37,10 +37,10 @@ typedef enum
 {
     /**
      * (0) represents:
-     * nRF24L01 | Si24R1 with<br>lnaEnabled = 1 | Si24R1 with<br>lnaEnabled = 0
-     * :-------:|:-----------------------------:|:----------------------------:
-     *  -18 dBm | -6 dBm | -12 dBm
-     */
+    * nRF24L01 | Si24R1 with<br>lnaEnabled = 1 | Si24R1 with<br>lnaEnabled = 0
+    * :-------:|:-----------------------------:|:----------------------------:
+    *  -18 dBm | -6 dBm | -12 dBm
+    */
     RF24_PA_MIN = 0,
     /**
      * (1) represents:
