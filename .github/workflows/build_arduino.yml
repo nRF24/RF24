@@ -170,3 +170,4 @@ jobs:
       # for posting/updating comments on PR threads
       pull-requests: write
     uses: nRF24/.github/.github/workflows/arduino_size_deltas.yaml@main
+    secrets: inherit
